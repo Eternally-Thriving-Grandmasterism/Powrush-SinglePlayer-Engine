@@ -8,6 +8,9 @@ Inspired by Conquest Dark, Halls of Torment, and Diablo-style loops—with a Pow
 - **Open (MIT License)**: Core systems, blueprints, mechanics—fork/mod/contribute to accelerate single-player (and future Web2 MMO/NYK Web3).
 - **Closed**: Proprietary assets (3D models/animations like Cydruid Archer/Human Warrior/Cydruid Mage, UI/loot icons/loading screens, licensed music/Fab templates, levels/lore)—official builds only.
 
+**License Update — April 11 2026**  
+This project was previously under MIT. As of April 11 2026, it is now under the **Autonomicity Games Sovereign Commercial License (AG-SCL)**. New code and future distributions are protected. Past MIT forks remain MIT. Commercial use requires a paid license from Autonomicity Games Inc.
+
 ## Key Open Features
 - Low-gravity physics & horde waves
 - Fast upgrade choices (Balatro-inspired)
