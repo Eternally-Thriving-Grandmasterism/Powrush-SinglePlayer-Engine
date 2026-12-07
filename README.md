@@ -8,7 +8,7 @@ Inspired by Conquest Dark, Halls of Torment, and Diablo-style loops—with a Pow
 - **Code:** core systems, blueprints and mechanics (see LICENSE).
 - **Closed**: Proprietary assets (3D models/animations like Cydruid Archer/Human Warrior/Cydruid Mage, UI/loot icons/loading screens, licensed music/Fab templates, levels/lore)—official builds only.
 
-Licence note (December 7th, 2026): the LICENSE file is the only licence for this repository. Older mentions of the MIT License or AG-SML v1.0 in these files are out of date.
+Licence note (December 7th, 2026): the LICENSE file is the only licence for this repository. Older mentions of the MIT License or AG-SCL v1.0 in these files are out of date.
 
 ## Key Open Features
 - Low-gravity physics & horde waves
